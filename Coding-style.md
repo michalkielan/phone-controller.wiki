@@ -1,4 +1,4 @@
-* Type names: UpperCamelCase
+* Type names: `UpperCamelCase`
 * Pointers: Type* type
 * Variables: underscore names
 * Functions: underscore names
