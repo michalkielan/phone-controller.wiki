@@ -7,7 +7,7 @@
 * Tabs policy: Tabs are two characters, space only
 * Comments: Each function has doxygen comments style in the declaration.
 * Intentation: Each bracket in new line, every if/else/switch etc. should has own bracket even 
-```
+```C
 if(1)
 {
   return 1;
