@@ -1,5 +1,5 @@
 ### Naming
-* Type names `struct UpperCamelCase`C
+* Type names `UpperCamelCase`
 * Variables underscore names `the_best_variable`
 * Functions underscore names `void the_best_function()`
 * Pointers start on the left `Type* type`
