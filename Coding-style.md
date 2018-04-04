@@ -6,8 +6,8 @@
 * Function specified only for uC should start with `hw_`
 
 ### Style
-* Tabs policy: Tabs are two characters, space only
-* Comments: Each function has doxygen comments style in the declaration.
+* Tabs are two characters, space only
+* Comments: each function has doxygen comments style in the declaration.
 
 ### Indentation: 
 * Each bracket in new line, every if/else/switch etc. should has own bracket even 
