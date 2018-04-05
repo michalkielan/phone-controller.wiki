@@ -19,4 +19,6 @@ if(1)
 ```
 
 ### Error handling
-* Functions returns function should 0 or positive value with data, negative error code when error    
+* Functions returns function should 0 or positive value with data, negative error code when error
+* Nullptr checking should be if-checking in the user interface. Internal interface should be assertions 
+   
